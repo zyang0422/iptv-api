@@ -6,7 +6,6 @@ CCTV-14,https://event.pull.hebtv.com/jishi/cp2.m3u8$订阅源
 
 卫视频道,#genre#
 浙江卫视,http://ali-xwl.cztv.com/live/channel011080Plxw.m3u8$订阅源
-安多卫视,https://liveout.xntv.tv/a65jur/96iln2.m3u8$订阅源
 
 4K频道,#genre#
 
@@ -54,12 +53,14 @@ TVB Plus,http://r.jdshipin.com/Nr5jq$订阅源
 嘉兴新闻综合,http://live.zohi.tv/video/s10001-fztv-1/index.m3u8$订阅源
 
 湖南频道,#genre#
+长沙新闻综合,http://ls.qingting.fm/live/4877.m3u8$订阅源
 
 江苏频道,#genre#
 南京教科,http://nklive.nbs.cn/hls/75b3c462-b831-4de7-a34b-5d3221db2069/index.m3u8$订阅源
 南京新闻综合,http://nklive.nbs.cn/hls/d511bc9d-a694-4453-b3a2-4fc842cc97a1/index.m3u8$订阅源
 新沂新闻,http://live.xysrmt.cn/xwzh/sd/live.m3u8?zjiangsd"$订阅源
 新沂生活,http://live.xysrmt.cn/shpd/sd/live.m3u8?zjiangsd$订阅源
+靖江新闻综合,http://ls.qingting.fm/live/23797.m3u8$订阅源
 
 北京频道,#genre#
 
@@ -85,25 +86,29 @@ TVB Plus,http://r.jdshipin.com/Nr5jq$订阅源
 旺苍新闻综合,http://live.spccmc.com:90/live/spxwzh.m3u8?%E5%85%B3%E6%B3%A8%E5%BE%AE%E4%BF%A1%E5%85%AC%E4%BC%97%E5%8F%B7[%E6%99%B4%E5%9B%AD]$订阅源
 松潘新闻综合,http://live.spccmc.com:90/live/spxwzh.m3u8?zsicd$订阅源
 汶川新闻综合,http://live.iwcmt.cn:90/live/zhxw.m3u8?zsicd$订阅源
-泸县新闻综合,https://m3u8channel.ganzitv.com/nmip-media/channellive/channel1/playlist.m3u8$订阅源
 营山电视台,http://file.ysxtv.cn/cms/videos/nmip-media/channellive/channel4/playlist.m3u8?zsicd#http://file.ysxtv.cn/cms/videos/nmip-media/channellive/channel4/playlist.m3u8$订阅源
 
 陕西频道,#genre#
+陕西公共,http://ls.qingting.fm/live/1222.m3u8$订阅源
 
 福建频道,#genre#
 三明新闻综合,https://ls.qingting.fm/live/5022100/64k.m3u8$订阅源
+三明新闻综合,http://ls.qingting.fm/live/4885.m3u8$订阅源
 云霄综合,http://live.zzyxxw.com:85/live/xwzh.m3u8?fujian,$订阅源
 福州少儿,http://live.zohi.tv/video/s10001-fztv-4/index.m3u8$订阅源
 
 海南频道,#genre#
+海南新闻,http://ls.qingting.fm/live/1861.m3u8$订阅源
 
 河南频道,#genre#
 
 河北频道,#genre#
 邢台综合,http://jwplay.hebyun.com.cn/live/xtsrmtzs/1500k/tzwj_video.m3u8$订阅源
 邢台综合,https://jwplay.hebyun.com.cn:443/live/xtsrmtzs/1500k/tzwj_video.m3u8$订阅源
+衡水公共,http://ls.qingting.fm/live/2810.m3u8$订阅源
 滦平新闻,http://jwplay.hebyun.com.cn/live/LPTV001/1500k/tzwj_video.m3u8$订阅源
 河北农民,https://ls.qingting.fm/live/1650/64k.m3u8$订阅源
+河北农民,http://ls.qingting.fm/live/1650.m3u8$订阅源
 
 贵州频道,#genre#
 
@@ -112,12 +117,16 @@ TVB Plus,http://r.jdshipin.com/Nr5jq$订阅源
 新疆频道,#genre#
 
 山东频道,#genre#
+山东新闻,http://ls.qingting.fm/live/60180.m3u8$订阅源
+山东生活,http://ls.qingting.fm/live/60260.m3u8$订阅源
 
 山西频道,#genre#
 
 安徽频道,#genre#
 铜陵新闻综合,https://ls.qingting.fm/live/21303/64k.m3u8$订阅源
 祁门综合,http://zbbf2.ahbztv.com/live/416.m3u8?zanhd$订阅源
+六安新闻综合,http://ls.qingting.fm/live/267.m3u8$订阅源
+六安公共,http://ls.qingting.fm/live/1794199.m3u8$订阅源
 亳州农村,http://zbbf2.ahbztv.com/live/418.m3u8?zanhd$订阅源
 
 宁夏频道,#genre#
@@ -130,8 +139,6 @@ TVB Plus,http://r.jdshipin.com/Nr5jq$订阅源
 云南频道,#genre#
 
 青海频道,#genre#
-安多卫视,https://liveout.xntv.tv/a65jur/96iln2.m3u8$订阅源
-西宁新闻综合,https://liveout.xntv.tv/a65jur/96iln2.m3u8?zqinghd$订阅源
 
 黑龙江频道,#genre#
 黑龙江新闻法治,https://ls.qingting.fm/live/4974/64k.m3u8$订阅源
@@ -165,4 +172,4 @@ TVB Plus,http://r.jdshipin.com/Nr5jq$订阅源
 射雕英雄传,https://live.metshop.top/huya/23824164$订阅源
 
 🕘️更新时间,#genre#
-2026-12-01 06:10:16,https://event.pull.hebtv.com/jishi/cp1.m3u8$订阅源
+2026-12-02 14:41:26,https://event.pull.hebtv.com/jishi/cp1.m3u8$订阅源
