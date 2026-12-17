@@ -91,18 +91,21 @@ jobs:
           if-no-files-found: warn
           retention-days: 7
 
-      # 控制仓库体积：日志/EPG 只保留最近 7 天，避免仓库无限膨胀
+      # 控制仓库体积：日志/EPG 只保留最近 2 天，每次运行自动清掉更早的
+      # -mtime +2 = 修改时间超过 2 天的文件；想改成 3 天就把 2 改成 3
       - name: Prune old logs
         if: always()
         run: |
-          find output/log output/epg -type f -mtime +7 -delete 2>/dev/null || true
+          find output/log output/epg -type f -mtime +2 -delete 2>/dev/null || true
+          # 顺手清空目录里的空文件夹
+          find output/log output/epg -type d -empty -delete 2>/dev/null || true
 
       - name: Commit and push if changed
         run: |
           git config --local user.email "github-actions[bot]@users.noreply.github.com"
           git config --local user.name "github-actions[bot]"
           git pull --rebase --autostash origin ${{ env.BRANCH_NAME }} || true
-          git add output/** version.json || true
+          git add -A output version.json || true
           if ! git diff --staged --quiet; then
             git commit -m "Github Action Auto Updated"
             git push
