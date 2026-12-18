@@ -11,7 +11,7 @@ on:
 
 permissions:
   contents: write
-  actions: read
+  actions: write   # 清理旧运行记录需要写权限
 
 concurrency:
   group: iptv-update-${{ github.ref }}
@@ -113,3 +113,21 @@ jobs:
             git commit -m "Github Action Auto Updated"
             git push || { git pull --rebase --autostash origin ${{ env.BRANCH_NAME }} && git push; }
           fi
+
+      # 只保留最近 3 天的运行记录，更早的连同产物一起删掉（想留 2 天就把 3 改成 2）
+      - name: Delete runs older than 3 days
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          REPO="${{ github.repository }}"
+          CUTOFF=$(date -u -d '3 days ago' +%Y-%m-%dT%H:%M:%SZ)
+          echo "将删除 $CUTOFF 之前的运行记录"
+          gh api --paginate "repos/$REPO/actions/runs?per_page=100" \
+            --jq '.workflow_runs[] | "\(.created_at) \(.id)"' > /tmp/runs.txt
+          while read -r created id; do
+            if [[ "$created" < "$CUTOFF" ]]; then
+              gh api -X DELETE "repos/$REPO/actions/runs/$id" >/dev/null 2>&1 \
+                && echo "已删除 run $id（$created）"
+            fi
+          done < /tmp/runs.txt
