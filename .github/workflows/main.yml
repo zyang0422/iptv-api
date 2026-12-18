@@ -15,7 +15,7 @@ permissions:
 
 concurrency:
   group: iptv-update-${{ github.ref }}
-  cancel-in-progress: false   # 关键：延迟导致的"撞车"不要互相取消，让它排队跑
+  cancel-in-progress: false   # 延迟导致的"撞车"不要互相取消，让它排队跑
 
 jobs:
   push:
@@ -32,7 +32,7 @@ jobs:
       - uses: actions/checkout@v6
         with:
           ref: ${{ env.BRANCH_NAME }}
-          fetch-depth: 1        # 仓库已经 600MB+，没必要每次拉全量历史
+          fetch-depth: 2        # 浅克隆足够，push 前 rebase 也留了一点余量
 
       - name: Run with setup-python 3.13
         uses: actions/setup-python@v5
@@ -91,22 +91,25 @@ jobs:
           if-no-files-found: warn
           retention-days: 7
 
-      # 控制仓库体积：日志/EPG 只保留最近 2 天，每次运行自动清掉更早的
-      # -mtime +2 = 修改时间超过 2 天的文件；想改成 3 天就把 2 改成 3
-      - name: Prune old logs
-        if: always()
-        run: |
-          find output/log output/epg -type f -mtime +2 -delete 2>/dev/null || true
-          # 顺手清空目录里的空文件夹
-          find output/log output/epg -type d -empty -delete 2>/dev/null || true
-
       - name: Commit and push if changed
         run: |
           git config --local user.email "github-actions[bot]@users.noreply.github.com"
           git config --local user.name "github-actions[bot]"
+
+          # 先同步远端，避免这 40 分钟里有人手动提交导致 push 被拒
           git pull --rebase --autostash origin ${{ env.BRANCH_NAME }} || true
-          git add -A output version.json || true
+
+          # 日志和 EPG 不再进仓库：epg.xml 单次 3.4MB、两个日志 0.85MB，
+          # 一天两次四十多天就能把仓库撑到几百 MB。调试用上面的 artifact 就够了。
+          # 如果要把 raw 的 EPG 链接给播放器用，把下面 epg 那一行注释掉。
+          for d in output/log output/epg; do
+            grep -qxF "$d/" .gitignore 2>/dev/null || echo "$d/" >> .gitignore
+          done
+          git rm -r --cached --quiet output/log output/epg 2>/dev/null || true
+
+          git add -A output .gitignore
+          [ -f version.json ] && git add version.json || true
           if ! git diff --staged --quiet; then
             git commit -m "Github Action Auto Updated"
-            git push
+            git push || { git pull --rebase --autostash origin ${{ env.BRANCH_NAME }} && git push; }
           fi
