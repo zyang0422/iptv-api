@@ -3,10 +3,14 @@ name: 'Update schedule'
 on:
   schedule:
     # 注意：GitHub 的 cron 一律按 UTC 计算，北京时间 = UTC + 8
-    # 故意避开整点（0 分）：整点是全平台排队最严重的时刻，容易被延迟甚至丢弃
-    - cron: '13 22 * * *'   # 北京 06:13
-    - cron: '43 10 * * *'   # 北京 18:43
-    - cron: '23 14 * * *'   # 北京 22:23，兜底补跑：前两次被丢了也能补一次
+    # 策略：不指望某一个点一定触发，靠"多点冗余"提高整体成功率
+    # 全部避开整点（0 分）和 UTC 00:00 / 12:00 两个最拥堵的时段，分钟数用奇数错开
+    - cron: '7 2 * * *'    # 北京 10:07
+    - cron: '37 5 * * *'   # 北京 13:37
+    - cron: '7 9 * * *'    # 北京 17:07
+    - cron: '37 13 * * *'  # 北京 21:37
+    - cron: '7 17 * * *'   # 北京 01:07
+    - cron: '37 21 * * *'  # 北京 05:37
   workflow_dispatch:        # 只能有这一个键；原来写的 branches 是无效参数，会让整个文件校验失败
 
 permissions:
@@ -20,7 +24,7 @@ concurrency:
 jobs:
   push:
     runs-on: ${{ matrix.operating-system }}
-    timeout-minutes: 180      # 原来 60 分钟，历史上有过 59 分钟的运行，随时会被 kill
+    timeout-minutes: 90       # 卡死时别长时间占住队列，90 分钟对 15–20 分钟的常态足够富余
     strategy:
       matrix:
         operating-system: [ 'ubuntu-latest' ]
