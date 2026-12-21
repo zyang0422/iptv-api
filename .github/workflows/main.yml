@@ -68,7 +68,27 @@ jobs:
         uses: nanasess/setup-chromedriver@master
 
       - name: Install FFmpeg
-        run: sudo apt-get update && sudo apt-get install -y ffmpeg
+        # 托管 runner 的 Ubuntu 镜像偶尔会 429/超时，apt-get 失败时退出码就是 100，
+        # 整条任务会在 30 秒内红掉（2026-12-21 run #61 就是这样挂的）。
+        # 所以：先重试，不行就换镜像源再装，最后打印版本确认。
+        run: |
+          set -u
+          try_install() {
+            sudo apt-get update -o Acquire::Retries=3 -o Acquire::http::Timeout=25 -o Acquire::https::Timeout=25 && \
+            sudo apt-get install -y ffmpeg -o Acquire::Retries=3 -o Acquire::http::Timeout=25 -o Acquire::https::Timeout=25
+          }
+          if try_install; then
+            echo "默认源安装成功"
+          else
+            echo "::warning::默认源安装 FFmpeg 失败，切换到阿里云镜像重试"
+            for f in /etc/apt/sources.list /etc/apt/sources.list.d/*.sources; do
+              [ -e "$f" ] || continue
+              sudo sed -i -E 's#https?://(azure\.)?archive\.ubuntu\.com/ubuntu/?#https://mirrors.aliyun.com/ubuntu/#g; s#https?://security\.ubuntu\.com/ubuntu/?#https://mirrors.aliyun.com/ubuntu/#g' "$f" || true
+            done
+            sudo apt-get update -o Acquire::Retries=3 || true
+            sudo apt-get install -y ffmpeg
+          fi
+          ffmpeg -version | head -n 1
 
       - name: Install pipenv
         run: pip3 install --user pipenv
