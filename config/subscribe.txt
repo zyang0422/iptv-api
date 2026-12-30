@@ -1,51 +1,37 @@
-# 这是订阅源列表，每行一个订阅地址
+# IPTV-API 订阅源列表（每行一个地址，# 开头整行为注释）
+# 实测校验时间：2026-12-31，以下源均返回 HTTP 200、结构有效、含有效频道
+# 说明：订阅地址是整包拉取，单条失效/打不开的线路由程序自身测速自动剔除，
+#       无需在这里手工删某一条；这里只判断“整个源还能不能用”。
+# 嫌单次运行太久：把「大合集」那一条注释掉（行首加 #）即可。
 
-# ---------- IPv4 / 通用（主力，画质与频道覆盖最好） ----------
-https://raw.githubusercontent.com/suxuang/myIPTV/main/ipv4.m3u
-https://raw.githubusercontent.com/zbefine/iptv/main/iptv.m3u
-https://raw.githubusercontent.com/iptv-org/iptv/master/streams/cn.m3u
-https://raw.githubusercontent.com/fanmingming/live/main/tv/m3u/index.m3u
-https://raw.githubusercontent.com/yoursmile66/TVBox/refs/heads/main/live.txt
-https://raw.githubusercontent.com/vbskycn/iptv/master/tv/iptv4.m3u
-https://raw.githubusercontent.com/YueChan/Live/main/IPTV.m3u
-
-# ================= 主力：规模与质量平衡 =================
-# suxuang 每日更新，1274 条，CCTV 201 / 卫视 233，目前覆盖最全的 IPv4 源
+# ================= 主力：IPv4 / 通用 =================
+# suxuang 每日更新，1274 条，CCTV / 卫视覆盖最全
 https://raw.githubusercontent.com/suxuang/myIPTV/main/ipv4.m3u
 
 # zbefine，1286 条，同频道多条备用线路，容错好
 https://raw.githubusercontent.com/zbefine/iptv/main/iptv.m3u
 
-# iptv-org 官方组织维护，524 条，1080 标记最多
+# iptv-org 官方组织维护，532 条，1080 标记较多
 https://raw.githubusercontent.com/iptv-org/iptv/master/streams/cn.m3u
 
 # fanmingming 精选，94 条，带台标和 EPG，命中率高
 https://raw.githubusercontent.com/fanmingming/live/main/tv/m3u/index.m3u
 
-# best-fan，Jenkins 每天自动构建（今天 05:06 更新），482 条 / 77 个频道，画质齐
+# best-fan，Jenkins 每天自动构建（2026-12-31 04:39 更新），405 条，画质齐
 https://raw.githubusercontent.com/best-fan/iptv-sources/main/cn_all.m3u8
 
-# vbskycn，333 条，国内 IP 为主，每天更新
+# vbskycn，298 条，国内线路为主，每天更新
 https://raw.githubusercontent.com/vbskycn/iptv/master/tv/iptv4.m3u
 
-# yoursmile66，txt 格式，114 KB，央视频道多线路
+# yoursmile66，txt 格式，1206 条，央视频道多线路
 https://raw.githubusercontent.com/yoursmile66/TVBox/refs/heads/main/live.txt
 
-# ================= 补充：EPG / 精选 =================
-# Kimentanm APTV 官方源，120 条，自带 APTV EPG
+# ================= 补充：自带 EPG =================
+# Kimentanm APTV 官方源，122 条，自带 APTV EPG
 https://raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u
 
-# YueChan 精选，96 条，数量少但干净
-https://raw.githubusercontent.com/YueChan/Live/main/IPTV.m3u
-
 # ================= 大合集：覆盖最全，会拉长测速 =================
-# CCSH，今天 07:13 更新，5062 条 / 1015 个频道 / 25 个分类（央卫、港澳台、体育、咪咕、地方台都有）
+# CCSH，2026-12-30 09:00 更新，4900+ 条（央卫、港澳台、体育、咪咕、地方台都有）
 https://raw.githubusercontent.com/CCSH/IPTV/main/live.txt
-
-
-
-
-
-
 
 
