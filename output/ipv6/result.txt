@@ -20,11 +20,9 @@ CCTV13,https://event.pull.hebtv.com/jishi/cp1.m3u8$订阅源
 CCTV14,http://cdn5.163189.xyz/163189/cctv14$订阅源
 CCTV14,https://php.jdshipin.com/TVOD/iptv.php?id=cctv14$订阅源
 CCTV14,https://event.pull.hebtv.com/jishi/cp2.m3u8$订阅源
-CCTV16,http://cdn5.163189.xyz/163189/cctv16-2$订阅源
-CCTV16,https://cdn.qd.je/163189.php?id=cctv16$订阅源
 CCTV16,https://php.jdshipin.com/TVOD/iptv.php?id=cctv16$订阅源
+CCTV16,https://cdn.qd.je/163189.php?id=cctv16$订阅源
 CCTV17,http://cdn5.163189.xyz/163189/cctv17$订阅源
-CETV4,http://www.ikerobot.com:1234/923287339$订阅源
 CCTV5+,https://php.jdshipin.com/TVOD/iptv.php?id=cctv5p$订阅源
 CCTV-1,http://php.jdshipin.com:8880/TVOD/iptv.php?id=rthk33$订阅源
 CCTV-1,http://cdn5.163189.xyz/163189/rthk33$订阅源
@@ -47,15 +45,14 @@ CCTV-13,https://event.pull.hebtv.com/jishi/cp1.m3u8$订阅源
 CCTV-14,http://cdn5.163189.xyz/163189/cctv14$订阅源
 CCTV-14,https://php.jdshipin.com/TVOD/iptv.php?id=cctv14$订阅源
 CCTV-14,https://event.pull.hebtv.com/jishi/cp2.m3u8$订阅源
-CCTV-16,http://cdn5.163189.xyz/163189/cctv16-2$订阅源
-CCTV-16,https://cdn.qd.je/163189.php?id=cctv16$订阅源
 CCTV-16,https://php.jdshipin.com/TVOD/iptv.php?id=cctv16$订阅源
+CCTV-16,https://cdn.qd.je/163189.php?id=cctv16$订阅源
 CCTV-17,http://cdn5.163189.xyz/163189/cctv17$订阅源
-CETV-4,http://www.ikerobot.com:1234/923287339$订阅源
 CCTV-5+,https://php.jdshipin.com/TVOD/iptv.php?id=cctv5p$订阅源
 
 卫视频道,#genre#
 香港卫视,https://epg.pw/stream/ad0b854c8dbe94e0e45c618aa5a6da822e8437f77ae84fdf6718423015495aaa.m3u8$订阅源
+浙江卫视,https://ali-xwl.cztv.com/live/channel011080Pnew.m3u8$订阅源
 东方卫视,https://epg.pw/stream/6aec3ea636542c53729b5c9dd290864ab04d4a69d2b9cb7864a9898779915898.m3u8$订阅源
 广西卫视,https://hlscdn.liangtv.cn/live/de0f97348eb84f62aa6b7d8cf0430770/dd505d87880c478f901f38560ca4d4e6.m3u8$订阅源
 西藏卫视,https://live.vtibet.cn/live/ZYWS20261016.stream.m3u8$订阅源
@@ -75,16 +72,15 @@ CCTV-5+,https://php.jdshipin.com/TVOD/iptv.php?id=cctv5p$订阅源
 动画频道,#genre#
 浙江少儿,http://ali-xwl.cztv.com/live/channel081080Plxw.m3u8$订阅源
 浙江少儿,https://ali-xwl.cztv.com/live/channel081080Pnew.m3u8$订阅源
-七龙珠,https://live.metshop.top/huya/11601966$订阅源
 七龙珠,https://live.ottiptv.cc/huya/11601966$订阅源
+七龙珠,https://live.metshop.top/huya/11601966$订阅源
 海绵宝宝,https://live.metshop.top/douyu/3949681$订阅源
-海绵宝宝,https://huyazhibo.de5.net/?id=11352919$订阅源
-中华小当家,https://live.metshop.top/huya/11342413$订阅源
 中华小当家,https://live.ottiptv.cc/huya/11342413$订阅源
-猫和老鼠,https://live.metshop.top/huya/11352879$订阅源
+中华小当家,https://live.metshop.top/huya/11342413$订阅源
 猫和老鼠,https://live.ottiptv.cc/huya/11352879$订阅源
-蜡笔小新,https://live.metshop.top/bilibili/30837590$订阅源
+猫和老鼠,https://live.metshop.top/huya/11352879$订阅源
 蜡笔小新,https://live.ottiptv.cc/bilibili/30837590$订阅源
+蜡笔小新,https://live.metshop.top/bilibili/30837590$订阅源
 
 电影频道,#genre#
 黑莓电影,https://epg.pw/stream/ffcb6572863f0745a7369fbd9d901f1dfd0ab8fab8bad8bebb4e01c90b303c47.m3u8$订阅源
@@ -95,86 +91,79 @@ CCTV-5+,https://php.jdshipin.com/TVOD/iptv.php?id=cctv5p$订阅源
 东森超视,https://epg.pw/stream/399d56f2f9e2d86aca7f158f518a9cdbe9b672cf3ad82813361922e06eaf4abe.m3u8$订阅源
 
 港·澳·台,#genre#
-翡翠台,http://r.jdshipin.com/GeWKr?id=fct720$订阅源
+翡翠台,https://cdn3.indevs.in/stream/live/hlt/$订阅源
 翡翠台,http://php.jdshipin.com:8880/TVOD/iptv.php?id=fct4$订阅源
 翡翠台,http://cdn5.163189.xyz/163189/hlfct$订阅源
-翡翠台,https://cdn3.indevs.in/stream/live/hlt/$订阅源
-翡翠台,https://cdn.qd.je/163189.php?id=jade$订阅源
 翡翠台,https://cdn6.cc.cd/163189/fct$订阅源
-明珠台,http://r.jdshipin.com/ZQ4kN$订阅源
+翡翠台,https://cdn.qd.je/163189.php?id=jade$订阅源
 明珠台,http://php.jdshipin.com/TVOD/iptv.php?id=mzt2$订阅源
-凤凰中文,http://r.jdshipin.com/cCCzW$订阅源
-凤凰中文,http://php.jdshipin.com:8880/TVOD/iptv.php?id=fhzw$订阅源
-凤凰中文,http://cdn5.163189.xyz/163189/fhzw$订阅源
+明珠台,http://r.jdshipin.com/ZQ4kN$订阅源
 凤凰中文,https://cdn3.indevs.in/stream/live/fhzw/$订阅源
-凤凰中文,https://cdn.qd.je/163189.php?id=fhzw$订阅源
-凤凰中文,https://cdn6.cc.cd/163189/fhzw$订阅源
+凤凰中文,http://r.jdshipin.com/cCCzW$订阅源
+凤凰中文,http://cdn5.163189.xyz/163189/fhzw$订阅源
 凤凰中文,https://cc.123.rr.kg/163189/fhzw$订阅源
+凤凰中文,https://cdn6.cc.cd/163189/fhzw$订阅源
+凤凰中文,https://cdn.qd.je/163189.php?id=fhzw$订阅源
 凤凰资讯,http://r.jdshipin.com/0Rp07$订阅源
-凤凰资讯,http://php.jdshipin.com:8880/TVOD/iptv.php?id=fhzx$订阅源
 凤凰资讯,http://cdn5.163189.xyz/163189/fhzx$订阅源
-凤凰资讯,https://cdn.qd.je/163189.php?id=fhzx$订阅源
-凤凰资讯,https://cdn6.cc.cd/163189/fhzx$订阅源
 凤凰资讯,https://cc.123.rr.kg/163189/fhzx$订阅源
+凤凰资讯,https://cdn6.cc.cd/163189/fhzx$订阅源
+凤凰资讯,https://cdn.qd.je/163189.php?id=fhzx$订阅源
 凤凰香港,http://r.jdshipin.com/yDoTN$订阅源
-凤凰香港,http://php.jdshipin.com:8880/TVOD/iptv.php?id=fhhk$订阅源
 凤凰香港,http://cdn5.163189.xyz/163189/fhhk$订阅源
-凤凰香港,https://cdn.qd.je/163189/fhhk$订阅源
-凤凰香港,https://cdn6.cc.cd/163189/fhhk$订阅源
 凤凰香港,https://cc.123.rr.kg/163189/fhhk$订阅源
+凤凰香港,https://cdn6.cc.cd/163189/fhhk$订阅源
+凤凰香港,https://cdn.qd.je/163189/fhhk$订阅源
 凤凰香港,https://epg.pw/stream/5f16dc7fc8aaaed3205516c63e4a8c24bca9dbba1181684244729cf574505b0e.m3u8$订阅源
 TVBS亚洲,http://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_5.m3u8?zshijd$订阅源
 香港卫视,https://epg.pw/stream/ad0b854c8dbe94e0e45c618aa5a6da822e8437f77ae84fdf6718423015495aaa.m3u8$订阅源
-无线新闻,http://r.jdshipin.com/CkuBd$订阅源
 无线新闻,http://php.jdshipin.com:8880/smt.php?id=inews_twn$订阅源
-无线新闻,https://cdn.qd.je/163189.php?id=wxxw$订阅源
-无线新闻,https://cdn6.cc.cd/163189/wxxwt$订阅源
+无线新闻,http://r.jdshipin.com/CkuBd$订阅源
 无线新闻,https://cc.123.rr.kg/163189/wxxwt$订阅源
+无线新闻,https://cdn6.cc.cd/163189/wxxwt$订阅源
+无线新闻,https://cdn.qd.je/163189.php?id=wxxw$订阅源
 东森超视,https://epg.pw/stream/399d56f2f9e2d86aca7f158f518a9cdbe9b672cf3ad82813361922e06eaf4abe.m3u8$订阅源
 
 AKTV,#genre#
-凤凰中文,http://r.jdshipin.com/cCCzW$订阅源
-凤凰中文,http://php.jdshipin.com:8880/TVOD/iptv.php?id=fhzw$订阅源
-凤凰中文,http://cdn5.163189.xyz/163189/fhzw$订阅源
 凤凰中文,https://cdn3.indevs.in/stream/live/fhzw/$订阅源
-凤凰中文,https://cdn.qd.je/163189.php?id=fhzw$订阅源
-凤凰中文,https://cdn6.cc.cd/163189/fhzw$订阅源
+凤凰中文,http://r.jdshipin.com/cCCzW$订阅源
+凤凰中文,http://cdn5.163189.xyz/163189/fhzw$订阅源
 凤凰中文,https://cc.123.rr.kg/163189/fhzw$订阅源
-无线新闻台(北美),http://r.jdshipin.com/CkuBd$订阅源
+凤凰中文,https://cdn6.cc.cd/163189/fhzw$订阅源
+凤凰中文,https://cdn.qd.je/163189.php?id=fhzw$订阅源
 无线新闻台(北美),http://php.jdshipin.com:8880/smt.php?id=inews_twn$订阅源
-无线新闻台(北美),https://cdn.qd.je/163189.php?id=wxxw$订阅源
-无线新闻台(北美),https://cdn6.cc.cd/163189/wxxwt$订阅源
+无线新闻台(北美),http://r.jdshipin.com/CkuBd$订阅源
 无线新闻台(北美),https://cc.123.rr.kg/163189/wxxwt$订阅源
+无线新闻台(北美),https://cdn6.cc.cd/163189/wxxwt$订阅源
+无线新闻台(北美),https://cdn.qd.je/163189.php?id=wxxw$订阅源
 凤凰资讯,http://r.jdshipin.com/0Rp07$订阅源
-凤凰资讯,http://php.jdshipin.com:8880/TVOD/iptv.php?id=fhzx$订阅源
 凤凰资讯,http://cdn5.163189.xyz/163189/fhzx$订阅源
-凤凰资讯,https://cdn.qd.je/163189.php?id=fhzx$订阅源
-凤凰资讯,https://cdn6.cc.cd/163189/fhzx$订阅源
 凤凰资讯,https://cc.123.rr.kg/163189/fhzx$订阅源
-无线新闻台,http://r.jdshipin.com/CkuBd$订阅源
+凤凰资讯,https://cdn6.cc.cd/163189/fhzx$订阅源
+凤凰资讯,https://cdn.qd.je/163189.php?id=fhzx$订阅源
 无线新闻台,http://php.jdshipin.com:8880/smt.php?id=inews_twn$订阅源
-无线新闻台,https://cdn.qd.je/163189.php?id=wxxw$订阅源
-无线新闻台,https://cdn6.cc.cd/163189/wxxwt$订阅源
+无线新闻台,http://r.jdshipin.com/CkuBd$订阅源
 无线新闻台,https://cc.123.rr.kg/163189/wxxwt$订阅源
-明珠台,http://r.jdshipin.com/ZQ4kN$订阅源
+无线新闻台,https://cdn6.cc.cd/163189/wxxwt$订阅源
+无线新闻台,https://cdn.qd.je/163189.php?id=wxxw$订阅源
 明珠台,http://php.jdshipin.com/TVOD/iptv.php?id=mzt2$订阅源
+明珠台,http://r.jdshipin.com/ZQ4kN$订阅源
 凤凰香港,http://r.jdshipin.com/yDoTN$订阅源
-凤凰香港,http://php.jdshipin.com:8880/TVOD/iptv.php?id=fhhk$订阅源
 凤凰香港,http://cdn5.163189.xyz/163189/fhhk$订阅源
-凤凰香港,https://cdn.qd.je/163189/fhhk$订阅源
-凤凰香港,https://cdn6.cc.cd/163189/fhhk$订阅源
 凤凰香港,https://cc.123.rr.kg/163189/fhhk$订阅源
+凤凰香港,https://cdn6.cc.cd/163189/fhhk$订阅源
+凤凰香港,https://cdn.qd.je/163189/fhhk$订阅源
 凤凰香港,https://epg.pw/stream/5f16dc7fc8aaaed3205516c63e4a8c24bca9dbba1181684244729cf574505b0e.m3u8$订阅源
-TVB Plus,http://r.jdshipin.com/Nr5jq$订阅源
 TVB Plus,http://php.jdshipin.com/TVOD/iptv.php?id=j2$订阅源
+TVB Plus,http://r.jdshipin.com/Nr5jq$订阅源
 中视,https://epg.pw/stream/850967cb490cf3c98e20a19b56de0e5a029710949cff71a4132bf059dcf656bc.m3u8$订阅源
 华视,https://epg.pw/stream/2ef08642072574008f65939021951a59fe9fc71369c751393f40a1b2234e18c9.m3u8$订阅源
 Astro AEC,http://php.jdshipin.com/smt.php?id=AEC$订阅源
 纬来体育台,https://epg.pw/stream/ab6df63b64d0cc44a1f4f029ed847a26fa54a7aebd455578fb05a63f02c22f4b.m3u8$订阅源
 
 广东频道,#genre#
-广东珠江,http://r.jdshipin.com/sE5vO$订阅源
 广东珠江,http://php.jdshipin.com/TVOD/iptv.php?id=gdzj$订阅源
+广东珠江,http://r.jdshipin.com/sE5vO$订阅源
 广东珠江,http://cdn5.163189.xyz/163189/gdzj$订阅源
 广东体育,http://php.jdshipin.com/TVOD/iptv.php?id=gdty$订阅源
 广东体育,http://cdn5.163189.xyz/163189/gdty$订阅源
@@ -182,8 +171,8 @@ Astro AEC,http://php.jdshipin.com/smt.php?id=AEC$订阅源
 广州综合,http://r.jdshipin.com/iR6Gq$订阅源
 广州综合,http://cdn5.163189.xyz/163189/gzxw$订阅源
 广州综合,https://168.sryze.cc/163189/gzzh$订阅源
-广州影视,http://r.jdshipin.com/TcKr2$订阅源
 广州影视,http://php.jdshipin.com:8880/gztv.php?id=yingshi$订阅源
+广州影视,http://r.jdshipin.com/TcKr2$订阅源
 广州竞赛,http://php.jdshipin.com:8880/gztv.php?id=jingsai$订阅源
 广州新闻,https://168.sryze.cc/163189/gzxw$订阅源
 
@@ -213,14 +202,8 @@ Astro AEC,http://php.jdshipin.com/smt.php?id=AEC$订阅源
 绍兴新闻综合,https://ali-xwl.cztv.com/live/shaoxingds.m3u8$订阅源
 
 湖南频道,#genre#
-湖南都市,http://php.jdshipin.com:8880/iptv.php?id=hnds$订阅源
-湖南经视,http://php.jdshipin.com:8880/iptv.php?id=hnjs$订阅源
 湖南电视剧,http://php.jdshipin.com:8880/iptv.php$订阅源
-湖南电影,http://php.jdshipin.com:8880/iptv.php?id=hndy$订阅源
-湖南爱晚,http://php.jdshipin.com:8880/iptv.php?id=hngg$订阅源
 湖南教育,http://php.jdshipin.com:8880/iptv.php$订阅源
-湖南娱乐,http://php.jdshipin.com:8880/iptv.php?id=hnyl$订阅源
-湖南国际,http://php.jdshipin.com:8880/iptv.php?id=hngj$订阅源
 
 江苏频道,#genre#
 南京十八,http://nklive.nbs.cn/hls/1173a815-bfdb-4c3c-9f73-89ec37ae7716/index.m3u8$订阅源
@@ -229,14 +212,11 @@ Astro AEC,http://php.jdshipin.com/smt.php?id=AEC$订阅源
 南京新闻综合,http://nklive.nbs.cn/hls/d511bc9d-a694-4453-b3a2-4fc842cc97a1/index.m3u8$订阅源
 新沂新闻,http://live.xysrmt.cn/xwzh/sd/live.m3u8?zjiangsd"$订阅源
 新沂生活,http://live.xysrmt.cn/shpd/sd/live.m3u8?zjiangsd$订阅源
-溧水新闻综合,http://www.ikerobot.com:1234/639737327$订阅源
 
 北京频道,#genre#
 北京新闻,https://brtv-radiolive.rbc.cn/alive/fm945.m3u8$订阅源
 
 上海频道,#genre#
-东方影视,http://www.ikerobot.com:1234/617290047$订阅源
-第一财经,http://www.ikerobot.com:1234/608780988$订阅源
 
 重庆频道,#genre#
 
@@ -275,13 +255,13 @@ Astro AEC,http://php.jdshipin.com/smt.php?id=AEC$订阅源
 河南频道,#genre#
 
 河北频道,#genre#
-邯郸新闻,http://jwcdnqx.hebyun.com.cn/live/hdxwzh/1500k/tzwj_video.m3u8$订阅源
 邯郸新闻,https://jwcdnqx.hebyun.com.cn/live/hdxwzh/1500k/tzwj_video.m3u8$订阅源
+邯郸新闻,http://jwcdnqx.hebyun.com.cn/live/hdxwzh/1500k/tzwj_video.m3u8$订阅源
 衡水公共,http://ls.qingting.fm/live/2810.m3u8$订阅源
 石家庄新闻综合,https://live.sjzntv.cn/rftlive/809631088acd4294b547de1b96bb0001/809631088acd4294b547de1b96bb0001.m3u8$订阅源
 滦平新闻,http://jwplay.hebyun.com.cn/live/LPTV001/1500k/tzwj_video.m3u8$订阅源
-河北农民,http://jwcdnqx.hebyun.com.cn/live/clzhpd/1500k/tzwj_video.m3u8?zhebd$订阅源
 河北农民,https://jwcdnqx.hebyun.com.cn/live/clzhpd/1500k/tzwj_video.m3u8?zhebd$订阅源
+河北农民,http://jwcdnqx.hebyun.com.cn/live/clzhpd/1500k/tzwj_video.m3u8?zhebd$订阅源
 河北农民,http://ls.qingting.fm/live/1650.m3u8$订阅源
 昌黎综合,https://jwcdnqx.hebyun.com.cn/live/clzhpd/1500k/tzwj_video.m3u8$订阅源
 任丘文娱,https://jwcdnqx.hebyun.com.cn/live/rqtv2/1500k/tzwj_video.m3u8$订阅源
@@ -300,7 +280,6 @@ Astro AEC,http://php.jdshipin.com/smt.php?id=AEC$订阅源
 
 山东频道,#genre#
 山东新闻,http://ls.qingting.fm/live/60180.m3u8$订阅源
-山东教育,http://www.ikerobot.com:1234/609154353$订阅源
 山东生活,http://ls.qingting.fm/live/60260.m3u8$订阅源
 
 山西频道,#genre#
@@ -339,25 +318,25 @@ Astro AEC,http://php.jdshipin.com/smt.php?id=AEC$订阅源
 音乐频道,#genre#
 
 经典剧场,#genre#
-笑傲江湖,https://live.metshop.top/huya/23865142$订阅源
 笑傲江湖,https://live.ottiptv.cc/huya/26355790$订阅源
+笑傲江湖,https://live.metshop.top/huya/23865142$订阅源
 笑傲江湖,https://lunbo.ottiptv.cc/yy/1382736914$订阅源
-天龙八部,https://live.metshop.top/huya/20985816$订阅源
 天龙八部,https://live.ottiptv.cc/huya/20985816$订阅源
-鹿鼎记,https://live.metshop.top/huya/23650774$订阅源
+天龙八部,https://live.metshop.top/huya/20985816$订阅源
 鹿鼎记,https://live.ottiptv.cc/yy/28265277$订阅源
+鹿鼎记,https://live.metshop.top/huya/23650774$订阅源
 鹿鼎记,https://lunbo.ottiptv.cc/yy/1354658049$订阅源
 鹿鼎记,http://live.ottiptv.cc/huya/23650774$订阅源
-仙剑奇侠传,https://live.metshop.top/yy/1382749903$订阅源
 仙剑奇侠传,https://live.ottiptv.cc/yy/1382749903$订阅源
-西游记,https://live.metshop.top/huya/26355861$订阅源
+仙剑奇侠传,https://live.metshop.top/yy/1382749903$订阅源
 西游记,https://live.ottiptv.cc/huya/26355861$订阅源
-三国演义,https://live.metshop.top/huya/11602081$订阅源
+西游记,https://live.metshop.top/huya/26355861$订阅源
 三国演义,https://live.ottiptv.cc/huya/11602081$订阅源
+三国演义,https://live.metshop.top/huya/11602081$订阅源
 三国演义,http://live.ottiptv.cc/huya/11602081$订阅源
 三国演义,http://live.metshop.top/huya/11602081$订阅源
-新白娘子传奇,https://live.metshop.top/yy/1354490667$订阅源
 新白娘子传奇,https://live.ottiptv.cc/yy/1354490667$订阅源
+新白娘子传奇,https://live.metshop.top/yy/1354490667$订阅源
 新白娘子传奇,https://lunbo.ottiptv.cc/yy/1354930969$订阅源
 新白娘子传奇,http://live.ottiptv.cc/yy/1354490667$订阅源
 封神榜,https://live.metshop.top/huya/29465849$订阅源
@@ -367,4 +346,4 @@ Astro AEC,http://php.jdshipin.com/smt.php?id=AEC$订阅源
 射雕英雄传,https://live.metshop.top/huya/23824164$订阅源
 
 🕘️更新时间,#genre#
-2027-01-02 10:24:25,http://php.jdshipin.com:8880/TVOD/iptv.php?id=rthk33$订阅源
+2027-01-02 17:14:44,http://php.jdshipin.com:8880/TVOD/iptv.php?id=rthk33$订阅源
